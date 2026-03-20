@@ -78,10 +78,6 @@ chrome-extension-builder/
 
 Total: 1,951 lines across 6 files.
 
-## Part of Forge Skills
-
-This skill is part of the [Forge Skills](../README.md) collection — 23 production-grade agent skills for modern development.
-
 ## License
 
 MIT
